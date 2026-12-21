@@ -8,6 +8,8 @@ Flashback añade controles a la **Grabación en retrospectiva** integrada del As
 
 **Beta pública 0.9** · `io.github.mxgnxs7165.flashback`. Probé el módulo en mi OnePlus Nord 5 (CPH2709) con la compilación `CPH2709_17.0.1.200(EX01)`.
 
+El código de Flashback 0.9 se publica bajo la licencia Apache 2.0. [Ver código fuente](https://github.com/Mxgnxs7165/flashback).
+
 **Proyecto personal.** Hice este módulo para mi propio uso y lo comparto porque puede ser útil para más gente. No tengo previsto darle mantenimiento. Usé IA como apoyo durante el desarrollo.
 
 **Temperatura.** Los ajustes de grabación más exigentes consumen más recursos del sistema y aumentan el riesgo de sobrecalentamiento. Se recomienda usar un cooler externo para el teléfono.
@@ -49,6 +51,8 @@ Con un objetivo de 60 FPS y bitrate automático, el juego probado produjo unos *
 Flashback adds controls to the built-in **retroactive recording** feature in Game Assistant on the OnePlus Nord 5. The settings are available under **Game Assistant → Tools → Game Capture**.
 
 **Public beta 0.9** · `io.github.mxgnxs7165.flashback`. I tested the module on my OnePlus Nord 5 (CPH2709) running build `CPH2709_17.0.1.200(EX01)`.
+
+Flashback 0.9 source code is available under the Apache License 2.0. [View source code](https://github.com/Mxgnxs7165/flashback).
 
 **Personal project.** I made this module for my own use and am sharing it because it might be useful to others. I have no plans to maintain it. I used AI to assist with development.
 
