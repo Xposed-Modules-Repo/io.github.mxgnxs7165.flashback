@@ -4,11 +4,11 @@
 
 ## Español
 
-Flashback añade controles a la **Grabación en retrospectiva** integrada del Asistente de juegos del OnePlus Nord 5. Los ajustes aparecen en **Asistente de juegos → Herramientas → Captura de juegos**.
+Flashback añade controles a la **Grabación en retrospectiva** integrada del Asistente de juegos. Los ajustes aparecen en **Asistente de juegos → Herramientas → Captura de juegos**.
 
-**Beta pública 0.9** · `io.github.mxgnxs7165.flashback`. Probé el módulo en mi OnePlus Nord 5 (CPH2709) con la compilación `CPH2709_17.0.1.200(EX01)`.
+**Beta pública 0.9.1** · `io.github.mxgnxs7165.flashback`. [Descargar la APK firmada](https://github.com/Xposed-Modules-Repo/io.github.mxgnxs7165.flashback/releases/tag/10-0.9.1).
 
-El código de Flashback 0.9 se publica bajo la licencia Apache 2.0. [Ver código fuente](https://github.com/Mxgnxs7165/flashback).
+El código de Flashback 0.9.1 se publica bajo la licencia Apache 2.0. [Ver código fuente](https://github.com/Mxgnxs7165/flashback).
 
 **Proyecto personal.** Hice este módulo para mi propio uso y lo comparto porque puede ser útil para más gente. No tengo previsto darle mantenimiento. Usé IA como apoyo durante el desarrollo.
 
@@ -23,6 +23,10 @@ El código de Flashback 0.9 se publica bajo la licencia Apache 2.0. [Ver código
 
 ### Compatibilidad probada
 
+La beta 0.9.1 elimina la restricción por modelo y compilación. Requiere el **Asistente de juegos 11.0.9** (`com.oplus.games`, código `110000009`), Android 13 o posterior y LSPosed con API 102. El dispositivo debe ofrecer la grabación en retrospectiva y los componentes internos que usa el módulo.
+
+Probé la beta 0.9.1 en mi OnePlus Nord 5 (CPH2709). La tabla recoge el entorno del ensayo original de la beta 0.9.
+
 | Componente | Versión |
 | --- | --- |
 | Teléfono | OnePlus Nord 5, modelo CPH2709 |
@@ -30,7 +34,7 @@ El código de Flashback 0.9 se publica bajo la licencia Apache 2.0. [Ver código
 | Asistente de juegos | `com.oplus.games` 11.0.9, código de versión `110000009` |
 | LSPosed | 2.2.3 (7982), con la API moderna 102 |
 
-El módulo verifica el modelo, la compilación y la versión del Asistente antes de activar sus ajustes. La compatibilidad con otras compilaciones y modelos se desconoce.
+Otras combinaciones de modelo y compilación quedan por probar.
 
 ### Instalación y uso
 
@@ -44,15 +48,15 @@ Para volver a los controles originales, desactiva Flashback en LSPosed y reinici
 
 ### Resultados del ensayo
 
-Con un objetivo de 60 FPS y bitrate automático, el juego probado produjo unos **58,6 fotogramas con cambios visibles por segundo a 720p** y **52,1 a 1080p**. El rendimiento depende del juego y de la carga del teléfono. Un ensayo de duración a 1080p guardó un clip de **60,1 segundos**.
+En la beta 0.9, con un objetivo de 60 FPS y bitrate automático, el juego probado produjo unos **58,6 fotogramas con cambios visibles por segundo a 720p** y **52,1 a 1080p**. El rendimiento depende del juego y de la carga del teléfono. Un ensayo de duración a 1080p guardó un clip de **60,1 segundos**.
 
 ## English
 
-Flashback adds controls to the built-in **retroactive recording** feature in Game Assistant on the OnePlus Nord 5. The settings are available under **Game Assistant → Tools → Game Capture**.
+Flashback adds controls to the built-in **retroactive recording** feature in Game Assistant. The settings are available under **Game Assistant → Tools → Game Capture**.
 
-**Public beta 0.9** · `io.github.mxgnxs7165.flashback`. I tested the module on my OnePlus Nord 5 (CPH2709) running build `CPH2709_17.0.1.200(EX01)`.
+**Public beta 0.9.1** · `io.github.mxgnxs7165.flashback`. [Download the signed APK](https://github.com/Xposed-Modules-Repo/io.github.mxgnxs7165.flashback/releases/tag/10-0.9.1).
 
-Flashback 0.9 source code is available under the Apache License 2.0. [View source code](https://github.com/Mxgnxs7165/flashback).
+Flashback 0.9.1 source code is available under the Apache License 2.0. [View source code](https://github.com/Mxgnxs7165/flashback).
 
 **Personal project.** I made this module for my own use and am sharing it because it might be useful to others. I have no plans to maintain it. I used AI to assist with development.
 
@@ -67,6 +71,10 @@ Flashback 0.9 source code is available under the Apache License 2.0. [View sourc
 
 ### Tested compatibility
 
+Beta 0.9.1 removes the device model and firmware build restriction. It requires **Game Assistant 11.0.9** (`com.oplus.games`, version code `110000009`), Android 13 or later, and LSPosed with API 102. The device must provide retroactive recording and the internal components the module uses.
+
+I tested beta 0.9.1 on my OnePlus Nord 5 (CPH2709). The table records the original beta 0.9 test setup.
+
 | Component | Version |
 | --- | --- |
 | Phone | OnePlus Nord 5, model CPH2709 |
@@ -74,7 +82,7 @@ Flashback 0.9 source code is available under the Apache License 2.0. [View sourc
 | Game Assistant | `com.oplus.games` 11.0.9, version code `110000009` |
 | LSPosed | 2.2.3 (7982), with modern API 102 |
 
-The module checks the phone model, system build, and Game Assistant version before enabling its settings. Compatibility with other builds and models is unknown.
+Other device and firmware combinations remain untested.
 
 ### Installation and use
 
@@ -88,4 +96,4 @@ To restore the original controls, disable Flashback in LSPosed and restart the G
 
 ### Test results
 
-With a target of 60 FPS and automatic bitrate, the game tested produced about **58.6 frames with visible changes per second at 720p** and **52.1 at 1080p**. Performance depends on the game and how much load the phone is under. A duration test at 1080p saved a **60.1-second** clip.
+In beta 0.9, with a target of 60 FPS and automatic bitrate, the game tested produced about **58.6 frames with visible changes per second at 720p** and **52.1 at 1080p**. Performance depends on the game and how much load the phone is under. A duration test at 1080p saved a **60.1-second** clip.
