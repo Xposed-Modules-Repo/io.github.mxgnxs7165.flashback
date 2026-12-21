@@ -17,7 +17,7 @@ Flashback añade controles a la **Grabación en retrospectiva** integrada del As
 | Calidad de grabación | 720p o 1080p en el selector original. El Asistente recuerda la selección por juego. |
 | FPS | Objetivo de 15 a 60 FPS. Valor inicial de 30 FPS. |
 | Bitrate de vídeo | Automático o de 1 a 40 Mb/s. En automático, el Asistente solicita 12 Mb/s a 720p o 20 Mb/s a 1080p. |
-| Duración de retrospectiva | 15, 30 o 60 segundos. La opción de 60 segundos se guarda por juego y el botón flotante muestra la duración. |
+| Duración de retrospectiva | 15, 30 o 60 segundos. La opción de 60 segundos se guarda por juego. Al elegirla, el botón flotante sigue mostrando 30 segundos. Ese indicador es solo visual. |
 
 ### Compatibilidad probada
 
@@ -63,7 +63,7 @@ Flashback adds controls to the built-in **retroactive recording** feature in Gam
 | Recording quality | 720p or 1080p in the original selector. Game Assistant remembers the choice for each game. |
 | Frame rate | Target of 15 to 60 FPS. Defaults to 30 FPS. |
 | Video bitrate | Automatic or 1 to 40 Mb/s. In automatic mode, Game Assistant requests 12 Mb/s at 720p or 20 Mb/s at 1080p. |
-| Retroactive recording duration | 15, 30, or 60 seconds. The 60-second option is saved per game, and the floating button displays the duration. |
+| Retroactive recording duration | 15, 30, or 60 seconds. The 60-second option is saved per game. When selected, the floating button still shows 30 seconds. This indicator is purely visual. |
 
 ### Tested compatibility
 
