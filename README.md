@@ -44,10 +44,6 @@ Para volver a los controles originales, desactiva Flashback en LSPosed y reinici
 
 Con un objetivo de 60 FPS y bitrate automático, el juego probado produjo unos **58,6 fotogramas con cambios visibles por segundo a 720p** y **52,1 a 1080p**. El rendimiento depende del juego y de la carga del teléfono. Un ensayo de duración a 1080p guardó un clip de **60,1 segundos**.
 
-### Cómo informar de un fallo
-
-Incluye el modelo, la compilación del sistema, las versiones de LSPosed y del Asistente y los pasos para reproducir el fallo. Si añades registros, basta con las líneas de `Flashback60Trial`.
-
 ## English
 
 Flashback adds controls to the built-in **retroactive recording** feature in Game Assistant on the OnePlus Nord 5. The settings are available under **Game Assistant → Tools → Game Capture**.
@@ -89,7 +85,3 @@ To restore the original controls, disable Flashback in LSPosed and restart the G
 ### Test results
 
 With a target of 60 FPS and automatic bitrate, the game tested produced about **58.6 frames with visible changes per second at 720p** and **52.1 at 1080p**. Performance depends on the game and how much load the phone is under. A duration test at 1080p saved a **60.1-second** clip.
-
-### How to report a bug
-
-Include the phone model, system build, LSPosed and Game Assistant versions, and steps to reproduce the issue. If you include logs, the `Flashback60Trial` lines are enough.
