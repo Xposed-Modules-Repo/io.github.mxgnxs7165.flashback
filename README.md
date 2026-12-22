@@ -1,4 +1,4 @@
-# Flashback 0.9.1 Beta · Quality and FPS
+# Flashback 0.9.2 Beta · Quality and FPS
 
 [English](#english) · [Español](#español)
 
@@ -6,9 +6,9 @@
 
 Flashback adds controls to the built-in **retroactive recording** feature in Game Assistant. The settings are available under **Game Assistant → Tools → Game Capture**.
 
-**Public beta 0.9.1** (`10-0.9.1`) · `io.github.mxgnxs7165.flashback`. [Download the signed APK](https://github.com/Xposed-Modules-Repo/io.github.mxgnxs7165.flashback/releases/tag/10-0.9.1).
+**Public beta 0.9.2** (`11-0.9.2`) · `io.github.mxgnxs7165.flashback`. [Download the signed APK](https://github.com/Xposed-Modules-Repo/io.github.mxgnxs7165.flashback/releases/tag/11-0.9.2).
 
-Flashback 0.9.1 source code is available under the Apache License 2.0. [View source code](https://github.com/Mxgnxs7165/flashback).
+Flashback 0.9.2 source code is available under the Apache License 2.0. [View source code](https://github.com/Mxgnxs7165/flashback).
 
 **Personal project.** I made this module for my own use and am sharing it because it might be useful to others. I have no plans to maintain it. I used AI to assist with development.
 
@@ -19,7 +19,7 @@ Flashback 0.9.1 source code is available under the Apache License 2.0. [View sou
 | Recording quality | 720p or 1080p in the original selector. Game Assistant remembers the choice for each game. |
 | Frame rate | Target of 15 to 60 FPS. Defaults to 30 FPS. |
 | Video bitrate | Automatic or 1 to 40 Mb/s. In automatic mode, Game Assistant requests 12 Mb/s at 720p or 20 Mb/s at 1080p. |
-| Retroactive recording duration | 15, 30, or 60 seconds. The 60-second option is saved per game. When selected, the floating button still shows 30 seconds. This indicator is purely visual. |
+| Retroactive recording duration | 15, 30, or 60 seconds. The 60-second option is saved per game. I tested this option in Flashback 0.9.2 and confirmed that the floating button shows 60 s. |
 
 ### Tested compatibility
 
@@ -54,9 +54,9 @@ In beta 0.9, with a target of 60 FPS and automatic bitrate, the game tested prod
 
 Flashback añade controles a la **Grabación en retrospectiva** integrada del Asistente de juegos. Los ajustes aparecen en **Asistente de juegos → Herramientas → Captura de juegos**.
 
-**Beta pública 0.9.1** (`10-0.9.1`) · `io.github.mxgnxs7165.flashback`. [Descargar la APK firmada](https://github.com/Xposed-Modules-Repo/io.github.mxgnxs7165.flashback/releases/tag/10-0.9.1).
+**Beta pública 0.9.2** (`11-0.9.2`) · `io.github.mxgnxs7165.flashback`. [Descargar la APK firmada](https://github.com/Xposed-Modules-Repo/io.github.mxgnxs7165.flashback/releases/tag/11-0.9.2).
 
-El código de Flashback 0.9.1 se publica bajo la licencia Apache 2.0. [Ver código fuente](https://github.com/Mxgnxs7165/flashback).
+El código de Flashback 0.9.2 se publica bajo la licencia Apache 2.0. [Ver código fuente](https://github.com/Mxgnxs7165/flashback).
 
 **Proyecto personal.** Hice este módulo para mi propio uso y lo comparto porque puede ser útil para más gente. No tengo previsto darle mantenimiento. Usé IA como apoyo durante el desarrollo.
 
@@ -67,7 +67,7 @@ El código de Flashback 0.9.1 se publica bajo la licencia Apache 2.0. [Ver códi
 | Calidad de grabación | 720p o 1080p en el selector original. El Asistente recuerda la selección por juego. |
 | FPS | Objetivo de 15 a 60 FPS. Valor inicial de 30 FPS. |
 | Bitrate de vídeo | Automático o de 1 a 40 Mb/s. En automático, el Asistente solicita 12 Mb/s a 720p o 20 Mb/s a 1080p. |
-| Duración de retrospectiva | 15, 30 o 60 segundos. La opción de 60 segundos se guarda por juego. Al elegirla, el botón flotante sigue mostrando 30 segundos. Ese indicador es solo visual. |
+| Duración de retrospectiva | 15, 30 o 60 segundos. La opción de 60 segundos se guarda por juego. Probé esta opción en Flashback 0.9.2 y confirmé que el botón flotante muestra 60 s. |
 
 ### Compatibilidad probada
 
