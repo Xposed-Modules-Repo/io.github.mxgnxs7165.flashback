@@ -1,99 +1,61 @@
-# Flashback 0.9.2 Beta · Quality and FPS
+# Flashback 0.9.5
 
 [English](#english) · [Español](#español)
 
 ## English
 
-Flashback adds controls to the built-in **retroactive recording** feature in Game Assistant. The settings are available under **Game Assistant → Tools → Game Capture**.
+Flashback is an LSPosed module that adds clip duration and video quality controls to retroactive recording in OPlus Game Assistant.
 
-**Public beta 0.9.2** (`11-0.9.2`) · `io.github.mxgnxs7165.flashback`. [Download the signed APK](https://github.com/Xposed-Modules-Repo/io.github.mxgnxs7165.flashback/releases/tag/11-0.9.2).
+### Compatibility
 
-Flashback 0.9.2 source code is available under the Apache License 2.0. [View source code](https://github.com/Mxgnxs7165/flashback).
+| OPlus Game Assistant (`com.oplus.games`) | Version code | Support in Flashback 0.9.5 |
+| --- | --- | --- |
+| 11.2.4 | `110020004` | Supported |
+| 11.0.9 | `110000009` | Legacy support retained. On-device testing of 0.9.5 is pending. |
 
-**Personal project.** I made this module for my own use and am sharing it because it might be useful to others. I have no plans to maintain it. I used AI to assist with development.
+Flashback requires Android 13 or later, LSPosed with API 102, and a device that offers retroactive recording. The module stays inactive on other Game Assistant version codes.
 
-**Heat.** More demanding recording settings use more system resources and increase the risk of the phone overheating. An external phone cooler is recommended.
+### Installation and recording controls
 
-| Setting | Options |
-| --- | --- |
-| Recording quality | 720p or 1080p in the original selector. Game Assistant remembers the choice for each game. |
-| Frame rate | Target of 15 to 60 FPS. Defaults to 30 FPS. |
-| Video bitrate | Automatic or 1 to 40 Mb/s. In automatic mode, Game Assistant requests 12 Mb/s at 720p or 20 Mb/s at 1080p. |
-| Retroactive recording duration | 15, 30, or 60 seconds. The 60-second option is saved per game. I tested this option in Flashback 0.9.2 and confirmed that the floating button shows 60 s. |
+1. Install the signed APK and enable Flashback in LSPosed with OPlus Game Assistant selected in its scope.
+2. Reopen Game Assistant. In 11.2.4, open **Game Capture** to adjust duration, resolution, frame rate, and bitrate.
+3. After changing resolution, frame rate, or bitrate, turn retroactive recording off and back on to apply the new settings.
 
-### Tested compatibility
+Available durations are **15, 30, and 60 seconds**, with **720p** and **1080p** resolution options. Higher settings increase system load and can raise device temperature. A phone cooler is recommended for extended recording sessions.
 
-Beta 0.9.1 removes the device model and firmware build restriction. It requires **Game Assistant 11.0.9** (`com.oplus.games`, version code `110000009`), Android 13 or later, and LSPosed with API 102. The device must provide retroactive recording and the internal components the module uses.
+[Download the signed APK](https://github.com/Xposed-Modules-Repo/io.github.mxgnxs7165.flashback/releases/tag/14-0.9.5) · [Source code](https://github.com/Mxgnxs7165/flashback/tree/v0.9.5)
 
-I tested beta 0.9.1 on my OnePlus Nord 5 (CPH2709). The table records the original beta 0.9 test setup.
+### Project and license
 
-| Component | Version |
-| --- | --- |
-| Phone | OnePlus Nord 5, model CPH2709 |
-| System | ColorOS 17.0.1, Android 17, build `CPH2709_17.0.1.200(EX01)` |
-| Game Assistant | `com.oplus.games` 11.0.9, version code `110000009` |
-| LSPosed | 2.2.3 (7982), with modern API 102 |
+Flashback is a personal project shared for anyone who finds it useful. AI tools assisted its development, and ongoing maintenance is not planned.
 
-Other device and firmware combinations remain untested.
-
-### Installation and use
-
-1. Install the APK from the module repository’s **Releases** section.
-2. In **LSPosed → Modules**, enable **Flashback · Calidad y FPS** and set its scope to **Game Assistant** (`com.oplus.games`). If you installed the test version, disable it before enabling this release.
-3. Close the game. In **Settings → Apps**, force stop Game Assistant and reopen it so LSPosed loads the module. Open a game that supports retroactive recording and go to **Game Capture**.
-4. Set the quality, frame rate, and bitrate. To apply a new frame rate or bitrate, turn retroactive recording off and back on. These settings apply when motion captures and death replays are off.
-5. To save the full minute, select **60 seconds** under **Duration** and let the buffer fill for at least a minute before saving.
-
-To restore the original controls, disable Flashback in LSPosed and restart the Game Assistant process.
-
-### Test results
-
-In beta 0.9, with a target of 60 FPS and automatic bitrate, the game tested produced about **58.6 frames with visible changes per second at 720p** and **52.1 at 1080p**. Performance depends on the game and how much load the phone is under. A duration test at 1080p saved a **60.1-second** clip.
+The source is distributed under the [Apache License 2.0](https://github.com/Mxgnxs7165/flashback/blob/v0.9.5/LICENSE). [libxposed API](https://github.com/libxposed/api/blob/master/LICENSE) is an Apache 2.0 compile-only dependency. OPlus Game Assistant is obtained separately.
 
 ## Español
 
-Flashback añade controles a la **Grabación en retrospectiva** integrada del Asistente de juegos. Los ajustes aparecen en **Asistente de juegos → Herramientas → Captura de juegos**.
+Flashback es un módulo LSPosed que añade controles de duración y calidad de vídeo a la grabación en retrospectiva del Asistente de juegos de OPlus.
 
-**Beta pública 0.9.2** (`11-0.9.2`) · `io.github.mxgnxs7165.flashback`. [Descargar la APK firmada](https://github.com/Xposed-Modules-Repo/io.github.mxgnxs7165.flashback/releases/tag/11-0.9.2).
+### Compatibilidad
 
-El código de Flashback 0.9.2 se publica bajo la licencia Apache 2.0. [Ver código fuente](https://github.com/Mxgnxs7165/flashback).
+| Asistente de juegos de OPlus (`com.oplus.games`) | Código de versión | Compatibilidad con Flashback 0.9.5 |
+| --- | --- | --- |
+| 11.2.4 | `110020004` | Compatible |
+| 11.0.9 | `110000009` | Se mantiene la compatibilidad. La prueba en un dispositivo con Flashback 0.9.5 está pendiente. |
 
-**Proyecto personal.** Hice este módulo para mi propio uso y lo comparto porque puede ser útil para más gente. No tengo previsto darle mantenimiento. Usé IA como apoyo durante el desarrollo.
+Flashback requiere Android 13 o posterior, LSPosed con API 102 y un dispositivo con grabación en retrospectiva. El módulo permanece inactivo con otros códigos de versión del Asistente.
 
-**Temperatura.** Los ajustes de grabación más exigentes consumen más recursos del sistema y aumentan el riesgo de sobrecalentamiento. Se recomienda usar un cooler externo para el teléfono.
+### Instalación y controles de grabación
 
-| Ajuste | Opciones |
-| --- | --- |
-| Calidad de grabación | 720p o 1080p en el selector original. El Asistente recuerda la selección por juego. |
-| FPS | Objetivo de 15 a 60 FPS. Valor inicial de 30 FPS. |
-| Bitrate de vídeo | Automático o de 1 a 40 Mb/s. En automático, el Asistente solicita 12 Mb/s a 720p o 20 Mb/s a 1080p. |
-| Duración de retrospectiva | 15, 30 o 60 segundos. La opción de 60 segundos se guarda por juego. Probé esta opción en Flashback 0.9.2 y confirmé que el botón flotante muestra 60 s. |
+1. Instala la APK firmada y activa Flashback en LSPosed con el Asistente de juegos de OPlus seleccionado en su ámbito.
+2. Vuelve a abrir el Asistente. En 11.2.4, entra en **Captura de juegos** para ajustar la duración, la resolución, los FPS y el bitrate.
+3. Tras cambiar la resolución, los FPS o el bitrate, desactiva y vuelve a activar la grabación en retrospectiva para aplicar los ajustes.
 
-### Compatibilidad probada
+Puedes elegir **15, 30 o 60 segundos** y una resolución de **720p** o **1080p**. Los ajustes más exigentes aumentan la carga del sistema y pueden elevar la temperatura del dispositivo. Se recomienda usar un cooler para el teléfono durante sesiones prolongadas.
 
-La beta 0.9.1 elimina la restricción por modelo y compilación. Requiere el **Asistente de juegos 11.0.9** (`com.oplus.games`, código `110000009`), Android 13 o posterior y LSPosed con API 102. El dispositivo debe ofrecer la grabación en retrospectiva y los componentes internos que usa el módulo.
+[Descargar la APK firmada](https://github.com/Xposed-Modules-Repo/io.github.mxgnxs7165.flashback/releases/tag/14-0.9.5) · [Código fuente](https://github.com/Mxgnxs7165/flashback/tree/v0.9.5)
 
-Probé la beta 0.9.1 en mi OnePlus Nord 5 (CPH2709). La tabla recoge el entorno del ensayo original de la beta 0.9.
+### Proyecto y licencia
 
-| Componente | Versión |
-| --- | --- |
-| Teléfono | OnePlus Nord 5, modelo CPH2709 |
-| Sistema | ColorOS 17.0.1, Android 17, compilación `CPH2709_17.0.1.200(EX01)` |
-| Asistente de juegos | `com.oplus.games` 11.0.9, código de versión `110000009` |
-| LSPosed | 2.2.3 (7982), con la API moderna 102 |
+Flashback es un proyecto personal que comparto por si resulta útil a otras personas. Usé herramientas de IA como apoyo durante el desarrollo y no tengo previsto darle mantenimiento.
 
-Otras combinaciones de modelo y compilación quedan por probar.
-
-### Instalación y uso
-
-1. Instala la APK de la sección **Releases** del repositorio del módulo.
-2. En **LSPosed → Módulos**, habilita **Flashback · Calidad y FPS** con el alcance **Asistente de juegos** (`com.oplus.games`). Si tenías la versión de pruebas, desactívala antes de activar esta edición.
-3. Cierra el juego. En **Ajustes → Apps**, fuerza la detención del Asistente de juegos y vuelve a abrirlo para que LSPosed cargue el módulo. Abre un juego que admita la retrospectiva y entra en **Captura de juegos**.
-4. Ajusta la calidad, los FPS y el bitrate. Para aplicar unos FPS o un bitrate nuevos, desactiva y activa otra vez la retrospectiva. Estos ajustes se aplican cuando las capturas en movimiento y la repetición de muerte están desactivadas.
-5. Para guardar el minuto completo, elige **60 segundos** en **Duración** y deja que el búfer acumule al menos un minuto antes de guardar.
-
-Para volver a los controles originales, desactiva Flashback en LSPosed y reinicia el proceso del Asistente.
-
-### Resultados del ensayo
-
-En la beta 0.9, con un objetivo de 60 FPS y bitrate automático, el juego probado produjo unos **58,6 fotogramas con cambios visibles por segundo a 720p** y **52,1 a 1080p**. El rendimiento depende del juego y de la carga del teléfono. Un ensayo de duración a 1080p guardó un clip de **60,1 segundos**.
+El código se distribuye bajo la [Licencia Apache 2.0](https://github.com/Mxgnxs7165/flashback/blob/v0.9.5/LICENSE). [libxposed API](https://github.com/libxposed/api/blob/master/LICENSE) es una dependencia de compilación con licencia Apache 2.0. El Asistente de juegos de OPlus se obtiene por separado.

@@ -1,1 +1,1 @@
-LSPosed module that modifies Game Assistant to unlock up to 60 seconds of retroactive recording and let you adjust resolution (720p or 1080p), frame rate, and bitrate. Requires Game Assistant 11.0.9 (com.oplus.games). Tested on ColorOS.
+LSPosed module for OPlus Game Assistant that extends retroactive recording to 60 seconds and adds resolution, frame rate, and bitrate controls. Supports Game Assistant 11.2.4 and 11.0.9.
